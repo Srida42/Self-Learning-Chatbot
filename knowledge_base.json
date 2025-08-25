@@ -1,0 +1,60 @@
+{
+  "questions": [
+    {
+      "question": "hello",
+      "answer": "hello! How are you?"
+    },
+    {
+      "question": "hi",
+      "answer": "hi there!"
+    },
+    {
+      "question": "what is your name",
+      "answer": "i'm just a chatbot, i dont have a name!"
+    },
+    {
+      "question": "bye",
+      "answer": "see you soon! byeee"
+    },
+    {
+      "question": "good morning",
+      "answer": "good morning! how are you feeling?"
+    },
+    {
+      "question": "good night",
+      "answer": "good night, sleep well!"
+    },
+    {
+      "question": "i love you",
+      "answer": "that's kind of you to say! i love you too."
+    },
+    {
+      "question": "thanks",
+      "answer": "you're welcome!"
+    },
+    {
+      "question": "what can you do",
+      "answer": "i can learn from you and respond to what you teach me."
+    },
+    {
+      "question": "hey",
+      "answer": "hey! how are you feeling today?"
+    },
+    {
+      "question": "hey greg",
+      "answer": "i like that name, hello!"
+    },
+    {
+      "question": "hieeeee",
+      "answer": "hieeeeeee"
+    },
+    {
+      "question": "whats the capital of france",
+      "answer": "paris"
+    },
+    {
+      "question": "is this a good project",
+      "answer": "of course!"
+    }
+  ]
+}
