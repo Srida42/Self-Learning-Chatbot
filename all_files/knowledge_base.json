@@ -55,6 +55,14 @@
     {
       "question": "is this a good project",
       "answer": "of course!"
+    },
+    {
+      "question": "good",
+      "answer": "that's great!"
+    },
+    {
+      "question": "how are you?",
+      "answer": "well... i'm a bot!"
     }
   ]
 }
